@@ -1,0 +1,47 @@
+.add-resource-container {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f8f0fc;
+  border-radius: 10px;
+}
+
+.add-resource-container h1 {
+  color: #8e44ad;
+}
+
+.add-resource-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-resource-container input,
+.add-resource-container select,
+.add-resource-container textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.add-resource-container textarea {
+  min-height: 100px;
+}
+
+.add-resource-container button {
+  padding: 12px;
+  background-color: #8e44ad;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.add-resource-container a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #8e44ad;
+}

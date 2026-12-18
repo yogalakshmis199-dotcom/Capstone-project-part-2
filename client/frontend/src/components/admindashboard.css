@@ -1,0 +1,89 @@
+.dashboard-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 35px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-container h1 {
+  color: #713b80;
+  margin-bottom: 15px;
+}
+
+.dashboard-container p { 
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.dashboard-container form {
+  max-width: 400px;
+  margin: 25px auto;
+}
+
+.dashboard-container input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  box-sizing: border-box;
+}
+
+.dashboard-container button {
+  padding: 12px 25px;
+  background: #713b80;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.dashboard-container button:hover {
+  background: #51245e;
+}
+
+.dashboard-stats {
+  background: #f1e5f5;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 300px;
+  border-radius: 12px;
+}
+
+.dashboard-stats h2 {
+  color: #713b80;
+}
+
+.dashboard-stats h1 {
+  font-size: 40px;
+  margin: 10px;
+}
+
+.dashboard-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.dashboard-buttons a {
+  text-decoration: none;
+  background: #713b80;
+  color: white;
+  padding: 13px 20px;
+  border-radius: 7px;
+}
+
+.dashboard-buttons a:hover {
+  background: #51245e;
+}
+
+.dashboard-container > a {
+  color: #713b80;
+  text-decoration: none;
+}
