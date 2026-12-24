@@ -4,7 +4,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT||5000;
 
 // 2. JSON Middleware
 app.use(express.json());
@@ -16,7 +16,7 @@ app.use(cors({
 }));
 
 // 4. Connect to MongoDB
-mongoose.connect("mongodb://localhost:27017/women-support-awareness-portal")
+mongoose.connect(process.env.MONGO_URI)
 .then(() => {
     console.log("MongoDB connected successfully!");
 
